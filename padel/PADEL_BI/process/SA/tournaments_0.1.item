@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Default" jobType="Standard">
+  <context confirmationNeeded="false" name="Default"/>
+  <parameters>
+    <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0" show="false"/>
+    <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USERNAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_GROUP" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KEY_TAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_END_POINT" value="" show="false"/>
+    <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
+    <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
+    <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="OVERRIDE_ENCODING_FLAG" value="false" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:XJRWgXPozmkHHoTHox97iBUAQBBmc5zcp3fE2CKI" show="false"/>
+    <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_OPERATIONS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_ERROR" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_WARNINGS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_INFO" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_STATCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_LOGCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_METERCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_CONSOLE_FLAG" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_FILES_FLAG" value="false" show="false"/>
+    <elementParameter field="DIRECTORY" name="FILE_PATH" value="&quot;C:/Users/imenb/Downloads/TOS_DI-20211109_1610-V8.0.1/TOS_DI-20211109_1610-V8.0.1/workspace/.metadata&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_STATS" value="&quot;stats_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_LOGS" value="&quot;logs_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_METTER" value="&quot;meter_file.txt&quot;" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CHECK" name="ON_DATABASE_FLAG" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE" value="tJDBCOutput" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_12" show="false"/>
+    <elementParameter field="TEXT" name="URL" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:CchWA4//D3AKmkE78yN0WHH+2UCvYDNn+rIS0lLw" show="false"/>
+    <elementParameter field="FILE" name="DBFILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_STATS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_LOGS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_METER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_RUNTIME_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_WARNING" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_REALTIME_STATS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="HEADER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_IMPORT" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="FOOTER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_IMPORT" value="" show="false"/>
+    <routinesParameter id="_UBsboPg-EfC_NuI6n5vJOw" name="DataOperation"/>
+    <routinesParameter id="_UC4ucPg-EfC_NuI6n5vJOw" name="Mathematical"/>
+    <routinesParameter id="_UDMQcPg-EfC_NuI6n5vJOw" name="Numeric"/>
+    <routinesParameter id="_UDRwAPg-EfC_NuI6n5vJOw" name="Relational"/>
+    <routinesParameter id="_UDXPkPg-EfC_NuI6n5vJOw" name="StringHandling"/>
+    <routinesParameter id="_UDnHMPg-EfC_NuI6n5vJOw" name="TalendDataGenerator"/>
+    <routinesParameter id="_UD40APg-EfC_NuI6n5vJOw" name="TalendDate"/>
+    <routinesParameter id="_UEa_gPg-EfC_NuI6n5vJOw" name="TalendStringUtil"/>
+    <routinesParameter id="_UEKg0Pg-EfC_NuI6n5vJOw" name="TalendString"/>
+  </parameters>
+  <node componentName="tMysqlConnection" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="64" posY="64">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBConnection_1" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MYSQL_8"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;localhost&quot;"/>
+    <elementParameter field="TEXT" name="TYPE" value="MySQL" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;3306&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;DB_PADEL&quot;"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;noDatetimeStringSync=true&quot;"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;root&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:vK+CaS89zrDf04UKOuyOMu73qA+dl0z5jtX/9+MG"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="USE_SHARED_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="SHARED_CONNECTION_NAME" value="" show="false"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="AUTO_COMMIT" value="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tLibraryLoad" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="256" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLibraryLoad_1" show="false"/>
+    <elementParameter field="MODULE_LIST" name="LIBRARY" value="&quot;mvn:org.apache.pdfbox/pdfbox/2.0.35/jar&quot;"/>
+    <elementParameter field="TABLE" name="HOTLIBS">
+      <elementValue elementRef="LIBPATH" value="&quot;C:/Talend/libs/pdfbox-2.0.35.jar&quot;"/>
+      <elementValue elementRef="LIBPATH" value="&quot;C:/Talend/libs/fontbox-2.0.35.jar&quot;"/>
+      <elementValue elementRef="LIBPATH" value="&quot;C:/Talend/libs/commons-logging-1.2.jar&quot;"/>
+    </elementParameter>
+    <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="736" posY="192">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_1" show="false"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="try {&#xA;    java.sql.Connection conn = (java.sql.Connection) globalMap.get(&quot;conn_tDBConnection_1&quot;);&#xA;    conn.setAutoCommit(false);&#xA;&#xA;    java.nio.file.Path folder = java.nio.file.Paths.get(&quot;C:/Talend/padel_Analytics/tournaments&quot;);&#xA;    java.nio.file.DirectoryStream&lt;java.nio.file.Path> stream = java.nio.file.Files.newDirectoryStream(folder, &quot;*.pdf&quot;);&#xA;&#xA;    java.util.regex.Pattern playerPattern = java.util.regex.Pattern.compile(&quot;^([A-Z][A-Z\\s]+),\\s*([A-Za-z\\s]+)$&quot;);&#xA;    java.util.regex.Pattern countryPattern = java.util.regex.Pattern.compile(&quot;^(ESP|ARG|BRA|POR|ITA|FRA|QAT|UAE|KSA|CHI|MEX|USA|GBR|GER|BEL|NED|SWE)$&quot;);&#xA;    java.util.regex.Pattern scorePattern = java.util.regex.Pattern.compile(&quot;^\\d{1,2}[\\s\\-]\\d{1,2}|\\d{1,2}\\(\\d+\\)|Bye|W\\.?O\\.?|RET$&quot;, java.util.regex.Pattern.CASE_INSENSITIVE);&#xA;    java.util.regex.Pattern roundPattern = java.util.regex.Pattern.compile(&quot;^(Final|Semifinals?|Semi-Finals?|Quarterfinals?|Quarter-Finals?|Round of \\d+|R16|R32|R64|QF|SF|F)$&quot;, java.util.regex.Pattern.CASE_INSENSITIVE);&#xA;    java.util.regex.Pattern seedPattern = java.util.regex.Pattern.compile(&quot;^(\\d{1,2}|WC|Q|LL|Alt)$&quot;, java.util.regex.Pattern.CASE_INSENSITIVE);&#xA;&#xA;    for (java.nio.file.Path pdfFile : stream) {&#xA;        System.out.println(&quot;Traitement: &quot; + pdfFile.getFileName());&#xA;&#xA;        org.apache.pdfbox.pdmodel.PDDocument doc = org.apache.pdfbox.pdmodel.PDDocument.load(pdfFile.toFile());&#xA;        org.apache.pdfbox.text.PDFTextStripper stripper = new org.apache.pdfbox.text.PDFTextStripper();&#xA;        String text = stripper.getText(doc);&#xA;        doc.close();&#xA;&#xA;        String[] lines = text.split(&quot;\\r?\\n&quot;);&#xA;&#xA;        String tournamentName = &quot;&quot;;&#xA;        String tournamentLocation = &quot;&quot;;&#xA;        String tournamentDate = &quot;&quot;;&#xA;        String prizeMoney = &quot;&quot;;&#xA;&#xA;        for (int i = 0; i &lt; Math.min(30, lines.length); i++) {&#xA;            String line = lines[i].trim();&#xA;            if (line.isEmpty()) continue;&#xA;            &#xA;            if (tournamentName.isEmpty() &amp;&amp; line.matches(&quot;.*(?:MAJOR|OPEN|MASTERS|P1|P2).*&quot;)) {&#xA;                tournamentName = line.replaceAll(&quot;[^A-Za-z0-9\\s]&quot;, &quot;&quot;).trim();&#xA;            }&#xA;            if (tournamentLocation.isEmpty() &amp;&amp; line.matches(&quot;.*[A-Z]+,\\s*[A-Z]{3}.*&quot;)) {&#xA;                tournamentLocation = line.replaceAll(&quot;[^A-Za-z,\\s]&quot;, &quot;&quot;).trim();&#xA;            }&#xA;            if (tournamentDate.isEmpty() &amp;&amp; line.matches(&quot;.*(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec).*\\d{4}.*&quot;)) {&#xA;                tournamentDate = line.trim();&#xA;            }&#xA;            if (prizeMoney.isEmpty() &amp;&amp; line.contains(&quot;€&quot;)) {&#xA;                java.util.regex.Matcher m = java.util.regex.Pattern.compile(&quot;€\\s*[\\d,]+&quot;).matcher(line);&#xA;                if (m.find()) prizeMoney = m.group();&#xA;            }&#xA;        }&#xA;&#xA;        java.sql.PreparedStatement ps = conn.prepareStatement(&#xA;            &quot;INSERT INTO tournaments (&quot; +&#xA;            &quot;tournament_name, tournament_location, tournament_date, prize_money, &quot; +&#xA;            &quot;round_name, seed, player1_name, player1_country, player2_name, player2_country, score) &quot; +&#xA;            &quot;VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)&quot;&#xA;        );&#xA;&#xA;        String currentRound = &quot;Main Draw&quot;;&#xA;        java.util.List&lt;String[]> matchBuffer = new java.util.ArrayList&lt;>();&#xA;        &#xA;        for (int i = 0; i &lt; lines.length; i++) {&#xA;            String line = lines[i].trim();&#xA;            if (line.isEmpty() || line.length() &lt; 2) continue;&#xA;            &#xA;            if (roundPattern.matcher(line).matches()) {&#xA;                currentRound = line;&#xA;                continue;&#xA;            }&#xA;            &#xA;            if (line.startsWith(&quot;----&quot;) || line.startsWith(&quot;|---&quot;) || line.equals(&quot;Bye&quot;)) continue;&#xA;            &#xA;            java.util.regex.Matcher playerMatcher = playerPattern.matcher(line);&#xA;            if (playerMatcher.matches()) {&#xA;                String playerName = playerMatcher.group(1).trim() + &quot;, &quot; + playerMatcher.group(2).trim();&#xA;                String seed = &quot;&quot;;&#xA;                String country = &quot;&quot;;&#xA;                &#xA;                if (i > 0) {&#xA;                    String prevLine = lines[i-1].trim();&#xA;                    if (seedPattern.matcher(prevLine).matches()) {&#xA;                        seed = prevLine.toUpperCase();&#xA;                    }&#xA;                }&#xA;                &#xA;                if (i + 1 &lt; lines.length) {&#xA;                    String nextLine = lines[i + 1].trim();&#xA;                    if (countryPattern.matcher(nextLine).matches()) {&#xA;                        country = nextLine;&#xA;                    }&#xA;                }&#xA;                &#xA;                matchBuffer.add(new String[]{seed, playerName, country});&#xA;                &#xA;                if (matchBuffer.size() == 2) {&#xA;                    String[] p1 = matchBuffer.get(0);&#xA;                    String[] p2 = matchBuffer.get(1);&#xA;                    &#xA;                    String score = &quot;&quot;;&#xA;                    for (int j = i + 1; j &lt; Math.min(i + 5, lines.length); j++) {&#xA;                        String scoreLine = lines[j].trim();&#xA;                        if (scorePattern.matcher(scoreLine).matches() || scoreLine.matches(&quot;\\d{1,2}\\s+\\d{1,2}.*&quot;)) {&#xA;                            score = scoreLine;&#xA;                            break;&#xA;                        }&#xA;                    }&#xA;                    &#xA;                    // Inline truncate&#xA;                    String p1Name = (p1[1] == null) ? &quot;&quot; : (p1[1].length() > 100 ? p1[1].substring(0, 100) : p1[1]);&#xA;                    String p1Country = (p1[2] == null) ? &quot;&quot; : (p1[2].length() > 5 ? p1[2].substring(0, 5) : p1[2]);&#xA;                    String p2Name = (p2[1] == null) ? &quot;&quot; : (p2[1].length() > 100 ? p2[1].substring(0, 100) : p2[1]);&#xA;                    String p2Country = (p2[2] == null) ? &quot;&quot; : (p2[2].length() > 5 ? p2[2].substring(0, 5) : p2[2]);&#xA;                    String seedVal = (p1[0] == null) ? &quot;&quot; : (p1[0].length() > 10 ? p1[0].substring(0, 10) : p1[0]);&#xA;                    String roundVal = (currentRound == null) ? &quot;&quot; : (currentRound.length() > 30 ? currentRound.substring(0, 30) : currentRound);&#xA;                    String scoreVal = (score == null) ? &quot;&quot; : (score.length() > 30 ? score.substring(0, 30) : score);&#xA;                    String tName = (tournamentName == null) ? &quot;&quot; : (tournamentName.length() > 100 ? tournamentName.substring(0, 100) : tournamentName);&#xA;                    String tLoc = (tournamentLocation == null) ? &quot;&quot; : (tournamentLocation.length() > 50 ? tournamentLocation.substring(0, 50) : tournamentLocation);&#xA;                    String tDate = (tournamentDate == null) ? &quot;&quot; : (tournamentDate.length() > 30 ? tournamentDate.substring(0, 30) : tournamentDate);&#xA;                    String tPrize = (prizeMoney == null) ? &quot;&quot; : (prizeMoney.length() > 30 ? prizeMoney.substring(0, 30) : prizeMoney);&#xA;                    &#xA;                    if (!p1Name.isEmpty() &amp;&amp; !p2Name.isEmpty() &amp;&amp; !p1Country.isEmpty() &amp;&amp; !p2Country.isEmpty()) {&#xA;                        ps.setString(1, tName);&#xA;                        ps.setString(2, tLoc);&#xA;                        ps.setString(3, tDate);&#xA;                        ps.setString(4, tPrize);&#xA;                        ps.setString(5, roundVal);&#xA;                        ps.setString(6, seedVal);&#xA;                        ps.setString(7, p1Name);&#xA;                        ps.setString(8, p1Country);&#xA;                        ps.setString(9, p2Name);&#xA;                        ps.setString(10, p2Country);&#xA;                        ps.setString(11, scoreVal);&#xA;                        ps.addBatch();&#xA;                    }&#xA;                    matchBuffer.clear();&#xA;                }&#xA;            }&#xA;        }&#xA;&#xA;        ps.executeBatch();&#xA;        conn.commit();&#xA;        ps.close();&#xA;        System.out.println(&quot;OK: &quot; + pdfFile.getFileName());&#xA;    }&#xA;&#xA;} catch (Exception e) {&#xA;    e.printStackTrace();&#xA;}&#xA;"/>
+    <elementParameter field="MEMO_IMPORT" name="IMPORT" value="import org.apache.pdfbox.pdmodel.PDDocument;&#xA;import org.apache.pdfbox.text.PDFTextStripper;&#xA;import java.io.File;&#xA;import java.sql.PreparedStatement;&#xA;import java.util.regex.*;&#xA;import java.sql.Connection;&#xA;import java.sql.PreparedStatement;&#xA;import java.util.regex.Pattern;&#xA;import java.util.regex.Matcher;&#xA;import java.io.*;&#xA;import java.util.*;&#xA;import java.sql.PreparedStatement;&#xA;import java.sql.SQLException;&#xA;import java.util.Map;&#xA;import java.util.List;&#xA;import java.io.BufferedWriter;&#xA;import java.sql.*;&#xA;import java.nio.file.Path;&#xA;import java.nio.file.Paths;&#xA;import java.nio.file.DirectoryStream;&#xA;import java.nio.file.Files;&#xA;import java.util.regex.Pattern;&#xA;import java.util.regex.Matcher;&#xA;import java.sql.Connection;&#xA;import java.sql.PreparedStatement;&#xA;"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tJava_1"/>
+  </node>
+  <node componentName="tMysqlCommit" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="992" posY="64">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBCommit_1" show="false"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_1"/>
+    <elementParameter field="CHECK" name="CLOSE" value="true"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBCommit_1"/>
+  </node>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tDBConnection_1" offsetLabelX="0" offsetLabelY="0" source="tDBConnection_1" target="tLibraryLoad_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk1" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tLibraryLoad_1" offsetLabelX="0" offsetLabelY="0" source="tLibraryLoad_1" target="tJava_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk2" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tJava_1" offsetLabelX="0" offsetLabelY="0" source="tJava_1" target="tDBCommit_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk3" show="false"/>
+  </connection>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBConnection_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLibraryLoad_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBCommit_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+</talendfile:ProcessType>

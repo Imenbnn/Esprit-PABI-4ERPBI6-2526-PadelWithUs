@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_y8CSgAZYEfGiPPQ_zsxOEQ" name="Climat" dataPackage="_y8CSgQZYEfGiPPQ_zsxOEQ" Server="Localhost 127.0.0.1" FilePath="C:/Users/imenb/OneDrive/Bureau/donnees_climat_padel_2023_2025.csv" Encoding="US-ASCII" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" CsvOption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_y8CSgQZYEfGiPPQ_zsxOEQ" name="default" dataManager="_y8CSgAZYEfGiPPQ_zsxOEQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_y8CSggZYEfGiPPQ_zsxOEQ" id="_upAXEAZYEfGiPPQ_zsxOEQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSgwZYEfGiPPQ_zsxOEQ" label="city" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CShAZYEfGiPPQ_zsxOEQ" label="country" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CShQZYEfGiPPQ_zsxOEQ" label="tournament" length="20" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CShgZYEfGiPPQ_zsxOEQ" label="latitude" length="10" precision="8" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CShwZYEfGiPPQ_zsxOEQ" label="longitude" length="9" precision="8" talendType="id_Double" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSiAZYEfGiPPQ_zsxOEQ" label="year" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSiQZYEfGiPPQ_zsxOEQ" label="month" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSigZYEfGiPPQ_zsxOEQ" label="month_num" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSiwZYEfGiPPQ_zsxOEQ" label="date_ref" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSjAZYEfGiPPQ_zsxOEQ" label="season" length="6" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSjQZYEfGiPPQ_zsxOEQ" label="temp_max_avg_c" length="4" precision="2" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSjgZYEfGiPPQ_zsxOEQ" label="temp_min_avg_c" length="4" precision="3" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSjwZYEfGiPPQ_zsxOEQ" label="temp_avg_c" length="4" precision="2" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSkAZYEfGiPPQ_zsxOEQ" label="precipitation_total_mm" length="5" precision="3" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSkQZYEfGiPPQ_zsxOEQ" label="precipitation_daily_avg_mm" length="3" precision="2" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSkgZYEfGiPPQ_zsxOEQ" label="rain_total_mm" length="5" precision="3" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSkwZYEfGiPPQ_zsxOEQ" label="snow_total_cm" length="3" precision="2" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSlAZYEfGiPPQ_zsxOEQ" label="rainy_days" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSlQZYEfGiPPQ_zsxOEQ" label="wind_max_kmh" length="4" precision="2" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSlgZYEfGiPPQ_zsxOEQ" label="wind_avg_kmh" length="4" precision="2" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSlwZYEfGiPPQ_zsxOEQ" label="wind_gust_max_kmh" length="4" precision="2" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSmAZYEfGiPPQ_zsxOEQ" label="humidity_avg_pct" length="4" precision="2" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSmQZYEfGiPPQ_zsxOEQ" label="sunshine_hours" length="5" precision="2" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_y8CSmgZYEfGiPPQ_zsxOEQ" label="padel_conditions" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

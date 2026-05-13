@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_pYLWoAZYEfGiPPQ_zsxOEQ" name="CoutCharges" dataPackage="_pYLWoQZYEfGiPPQ_zsxOEQ" Server="Localhost 127.0.0.1" FilePath="C:/Users/imenb/Downloads/padel_chargesCout.csv" Encoding="UTF-8" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" CsvOption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_pYLWoQZYEfGiPPQ_zsxOEQ" name="default" dataManager="_pYLWoAZYEfGiPPQ_zsxOEQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_pYLWogZYEfGiPPQ_zsxOEQ" id="_XWQCQAZYEfGiPPQ_zsxOEQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pYLWowZYEfGiPPQ_zsxOEQ" label="PosteCharges" length="47" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pYLWpAZYEfGiPPQ_zsxOEQ" label="CoutMin" length="7" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pYLWpQZYEfGiPPQ_zsxOEQ" label="coutMax" length="7" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_pYLWpgZYEfGiPPQ_zsxOEQ" label="TypesCharges" length="37" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

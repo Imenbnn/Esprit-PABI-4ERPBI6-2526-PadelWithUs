@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_AeupMAZeEfGEn5u5gPpljg" name="Calendar" dataPackage="_AeupMQZeEfGEn5u5gPpljg" Server="Localhost 127.0.0.1" FilePath="C:/Users/imenb/Downloads/calendrier (1).csv" Encoding="UTF-8" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" CsvOption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_AeupMQZeEfGEn5u5gPpljg" name="default" dataManager="_AeupMAZeEfGEn5u5gPpljg">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_AeupMgZeEfGEn5u5gPpljg" id="_5xvz0AZdEfGEn5u5gPpljg" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AeupMwZeEfGEn5u5gPpljg" label="Mois" length="16" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AeupNAZeEfGEn5u5gPpljg" label="Cat_gorie" length="19" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AeupNQZeEfGEn5u5gPpljg" label="Nom_de_l__v_nement" length="19" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_AeupNgZeEfGEn5u5gPpljg" label="Lieu" length="17" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

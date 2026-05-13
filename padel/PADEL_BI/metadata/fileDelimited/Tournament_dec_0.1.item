@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_WVDH0f3wEfCkcLe-EGY2cw" name="Tournament_dec" dataPackage="_WVDH0v3wEfCkcLe-EGY2cw" Server="Localhost 127.0.0.1" FilePath="C:/Users/imenb/OneDrive/Bureau/Tournament_dec.csv" Encoding="US-ASCII" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" CsvOption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_WVDH0v3wEfCkcLe-EGY2cw" name="default" dataManager="_WVDH0f3wEfCkcLe-EGY2cw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_WVDH0_3wEfCkcLe-EGY2cw" id="_frERcP3vEfCkcLe-EGY2cw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WVDH1P3wEfCkcLe-EGY2cw" label="Pos" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WVDH1f3wEfCkcLe-EGY2cw" label="Seed" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WVDH1v3wEfCkcLe-EGY2cw" label="Player_1" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WVDH1_3wEfCkcLe-EGY2cw" label="Player_2" length="21" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WVDH2P3wEfCkcLe-EGY2cw" label="Nat" length="7" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WVDH2f3wEfCkcLe-EGY2cw" label="Round_Reach" length="13" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WVDH2v3wEfCkcLe-EGY2cw" label="Last_Score" length="14" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WVDH2_3wEfCkcLe-EGY2cw" label="Points" length="5" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_WVDH3P3wEfCkcLe-EGY2cw" label="Date" length="20" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
